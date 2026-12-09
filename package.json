@@ -1,22 +1,20 @@
 {
-  "name": "campusnest-frontend",
-  "private": true,
+  "name": "campusnest-backend",
   "version": "1.0.0",
+  "description": "CampusNest Node.js + Express REST API with Firebase Auth, Firestore, and Cloudinary",
+  "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "start": "node server.js",
+    "dev": "node --watch server.js"
   },
   "dependencies": {
-    "lucide-react": "^0.468.0",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1"
-  },
-  "devDependencies": {
-    "@tailwindcss/vite": "^4.0.0",
-    "@vitejs/plugin-react": "^4.3.4",
-    "tailwindcss": "^4.0.0",
-    "vite": "^6.0.0"
+    "cloudinary": "^2.5.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "firebase-admin": "^12.7.0",
+    "helmet": "^8.0.0",
+    "multer": "^1.4.5-lts.1"
   }
 }

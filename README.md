@@ -1,5 +1,6 @@
-# CampusNest Frontend (Vercel Ready)
+# CampusNest Backend (Render Ready)
 
-1. Upload all files inside this folder to your GitHub repository.
-2. Import into Vercel (Framework Preset: Vite).
-3. Optional Environment Variables: VITE_API_BASE_URL, VITE_FIREBASE_API_KEY, VITE_CLOUDINARY_CLOUD_NAME.
+1. Upload all extracted files to your backend GitHub repository.
+2. Create a new Web Service on Render (Build Command: `npm install`, Start Command: `npm start`).
+3. Add environment variables from `.env.example` (Firebase Admin + Cloudinary).
+4. Verify live server health at `/api/health` and set `VITE_API_BASE_URL` in Vercel.
